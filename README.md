@@ -22,7 +22,7 @@ Production-ready backend API built with Go (Gin framework) and PostgreSQL for em
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Shiv150896-lovely/GalenAI_Assignment.git
 cd GalenAI-Assignment
 ```
 
@@ -91,7 +91,7 @@ POST /api/v1/auth/register
 Content-Type: application/json
 
 {
-  "email": "user@example.com",
+  "email": "shiv.rana@dispatchnetwork.co",
   "password": "securepassword123"
 }
 ```
@@ -102,7 +102,7 @@ POST /api/v1/auth/login
 Content-Type: application/json
 
 {
-  "email": "user@example.com",
+  "email": "shiv.rana@dispatchnetwork.co",
   "password": "securepassword123"
 }
 ```
@@ -129,7 +129,7 @@ Authorization: Bearer <token>
 Content-Type: application/json
 
 {
-  "full_name": "John Doe",
+  "full_name": "Shiv Rana",
   "job_title": "Software Engineer",
   "country": "United States",
   "salary": 100000
@@ -155,7 +155,7 @@ Authorization: Bearer <token>
 Content-Type: application/json
 
 {
-  "full_name": "John Doe Updated",
+  "full_name": "Shiv Updated",
   "job_title": "Senior Software Engineer",
   "country": "United States",
   "salary": 120000
@@ -250,14 +250,14 @@ You can test the API using tools like:
 ```bash
 curl -X POST http://localhost:8080/api/v1/auth/register \
   -H "Content-Type: application/json" \
-  -d '{"email":"test@example.com","password":"password123"}'
+  -d '{"email":"shiv.rana@dispatchnetwork.co","password":"password123"}'
 ```
 
 #### Login
 ```bash
 curl -X POST http://localhost:8080/api/v1/auth/login \
   -H "Content-Type: application/json" \
-  -d '{"email":"test@example.com","password":"password123"}'
+  -d '{"email":"shiv.rana@dispatchnetwork.co","password":"password123"}'
 ```
 
 #### Create Employee (with token)
@@ -266,7 +266,7 @@ curl -X POST http://localhost:8080/api/v1/employees \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer <your_token>" \
   -d '{
-    "full_name": "John Doe",
+    "full_name": "Shiv Rana",
     "job_title": "Software Engineer",
     "country": "United States",
     "salary": 100000
